@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+a, a:hover{
+    text-decoration: none;
+    display: inline-block;
+}
+img{
+    vertical-align: middle;
+}
+ul, ol{
+    list-style: none;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/*home part start*/
+.navbar{
+    background-color: #1E1E1E; 
+}
+.nav-link {
+color: #959595;
+font-size: 20px;
+font-weight: 700;
+font-family: "Lato", sans-serif;
+
+}
+.nav-link:hover{
+color: rgba(253, 111, 0, 1);
+}
+.hire{
+    background: rgba(253, 111, 0, 1);
+    padding: 12px 40px;
+    border-radius: 10px;
+    color: #ffff;
+    outline: 0;
+}
+/*home part end*/
+/*banner part start*/
+#bannerpart{
+    background-color: #1E1E1E;
+}
+.letter_part{
+margin-top: 50px;
+}
+
+.ban_letter h4{
+color: #959595;
+font-size: 24px;
+font-weight: 600;
+letter-spacing: 3%;
+font-family: "Lato", sans-serif;
+padding: 20px 0;
+}
+.ban_letter h2{
+color: rgba(149, 149, 149, 1);
+font-size: 28px;
+font-weight: 700;
+font-family: "Lato", sans-serif;
+
+}
+.ban_letter h1{
+background: linear-gradient(to right, rgba(152, 67, 0, 1), rgba(253, 111, 0, 1), rgba(202, 89, 0, 1));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-size: 70px;
+font-weight: 900;
+font-family: "Lato", sans-serif;
+padding: 20px 0;
+}
+.ban_icon i{
+    
+    color: #ffff;
+    font-size: 24px;
+    font-weight: 24px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+   
+}
+.iconround{
+    height: 40px;
+    width: 40px;
+     border: 2px solid rgba(87, 87, 87, 1);
+    border-radius: 50%;
+    position: relative;
+    margin-right: 20px;
+    
+}
+.ban_icon{
+    padding-right: 17px;
+    padding-bottom: 30px;
+    display: flex;
+}
+.ban_icon i:hover{
+    background: rgba(253, 111, 0, 1);
+}
+.ban_btn a{
+    background: rgba(253, 111, 0, 1);
+    padding: 12px 40px;
+    border-radius: 10px;
+    color: #ffff;
+    outline: 0;
+}
+.ban_btn{
+    padding: 20px 0;
+}
+.ban_btn :hover {
+    background: transparent;
+    border: 2px solid;
+
+}
+.bannercounter{
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 10px;
+    margin: 25px 0;
+   
+}
+.counteritem h2{
+font-size: 24px;
+font-weight: 800;
+color: #fd6f00;
+
+
+}
+.counteritem{
+    border-right: 2px solid red;
+   
+}
+.counteritem h3{
+font-size: 20px;
+padding-top: 40px;
+font-weight: 700;
+letter-spacing: 3%;
+color: #ffff;
+}
+.counteritemlast h2{
+
+font-size: 24px;
+font-weight: 800;
+color: #fd6f00
+}
+.counteritemlast h3{
+font-size: 20px;
+padding-top: 40px;
+font-weight: 700;
+letter-spacing: 3%;
+color: #ffff;
+
+}
+.imagefile{
+    margin-left: 40px;}
+/*banner part end*/ 
+/*service part start*/
+#servicepart{
+background-color: #1E1E1E; 
+
+}
+.textline h3{
+    padding-bottom: 20px;
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffff;
+}
+.textline p{
+    padding-bottom: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    color: rgba(112, 112, 112, 1);
+line-height: 160%;
+}
+.box{
+    padding: 20px ;
+    height: 280px;
+    background-color: rgba(255, 255, 255, 0.04);
+    margin-bottom: 20px;
+    border-radius: 20px;
+    
+}
+.box i{
+    color: rgba(253, 111, 0, 1);
+    padding: 20px 120px;
+}
+.box h4{
+    color: rgba(253, 111, 0, 1);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 3%;
+    padding-left: 90px;
+}
+.box p{
+    font-weight: 500;
+    font-size: 20px;
+  color: rgba(87, 87, 87, 1);
+  padding: 50px;
+  line-height: 160%;
+  letter-spacing: 3%;
+}
+/*service part end/*
+/*service part start/*
+/*service part end/*
+
